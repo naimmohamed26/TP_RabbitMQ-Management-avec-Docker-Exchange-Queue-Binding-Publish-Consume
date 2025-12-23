@@ -1,2 +1,10 @@
-# TP_RabbitMQ-Management-avec-Docker-Exchange-Queue-Binding-Publish-Consume
-..
+<img width="427" height="239" alt="10" src="https://github.com/user-attachments/assets/88c5b01c-09f0-41fe-b0aa-551060833ad9" />
+<img width="557" height="371" alt="9" src="https://github.com/user-attachments/assets/60a34be5-6d2f-4e7e-808c-1133d17029aa" />
+<img width="643" height="365" alt="8" src="https://github.com/user-attachments/assets/afc33e2b-64ba-4a6f-9445-3011b8156b6b" />
+<img width="532" height="353" alt="7" src="https://github.com/user-attachments/assets/6df9d840-37f0-480d-990a-b4d814a01693" />
+<img width="679" height="247" alt="6" src="https://github.com/user-attachments/assets/5f74a5cd-478a-42c8-b219-8a88760faaab" />
+<img width="532" height="352" alt="5" src="https://github.com/user-attachments/assets/276e81ad-458b-4fe9-b324-f0d8cbdad836" />
+<img width="532" height="375" alt="4" src="https://github.com/user-attachments/assets/5af5acaa-4464-4b25-bfc0-13984fe3dee7" />
+<img width="913" height="467" alt="3" src="https://github.com/user-attachments/assets/231ac6b1-dee9-446f-8e22-484c90f2171c" />
+<img width="950" height="533" alt="2" src="https://github.com/user-attachments/assets/e909cb7b-aa8c-4804-a8c6-3da87625d17f" />
+<img width="838" height="373" alt="1" src="https://github.com/user-attachments/assets/85097717-1916-4b2f-94ea-75c435fb211a" />
